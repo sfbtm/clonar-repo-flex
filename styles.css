@@ -25,6 +25,8 @@ body {
     padding: 1rem 0;
     box-shadow: 0 2px 5px rgba(0,0,0,0.1);
     border: 0.2rem solid black;
+    display: flex;
+    flex-direction: column;
 }
 
 .header-menu__titulo{
@@ -38,8 +40,12 @@ body {
     margin-top: 1rem;
 }
 
+.header-menu__lista{
+    display: flex;
+    justify-content: center;
+}
+
 .header-menu__item{
-    display: inline-block;
     margin: 0 1rem;
 }
 
@@ -96,7 +102,12 @@ body {
 
 }
 
-.tarjeta-producto{
+.productos-destacados__container{
+    display: flex;
+    justify-content: center;
+}
+
+.productos-destacados__container__tarjeta-producto{
     width: 26%;
     background-color: #a3bbfd;
     border: 0.3rem solid black;
@@ -104,58 +115,53 @@ body {
     padding: 1.2rem;
     margin: 4rem 2rem;
     box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-    display: inline-block;
 }
 
 
-.tarjeta-producto__imagen {
+.productos-destacados__container__tarjeta-producto__imagen{
     width: 100%;
     height: auto;
     border-radius: 5px;
 }
 
-.tarjeta-producto__titulo {
+.productos-destacados__container__tarjeta-producto__titulo {
     font-size: 1.5rem;
     margin: 0.5rem 0;
 }
 
-.tarjeta-producto__descripcion {
+.productos-destacados__container__tarjeta-producto__descripcion {
     font-size: 1rem;
     color: black;
     margin-bottom: 1rem;
 }
 
-.boton {
+.productos-destacados__container__tarjeta-producto__boton {
     width: 7rem;
     font-size: 1.2rem;
     font-weight: bold;
     margin-bottom: 1rem;
     padding: 0.5rem;
     display: block;
+    color: black;
+    border: 0.3rem solid black;
+    margin: 0 auto;
+    
 }
 
-.boton__precio--primario{
+.productos-destacados__container__tarjeta-producto__boton:hover{
+    color: lightgreen;
+    border-color: lightgreen;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.productos-destacados__container__tarjeta-producto__precio{
     width: 6rem;
     color: #e67d22de;
     border: 0.3rem solid #e67d22a9;
 
 }
 
-.boton__comprar--primario{
-    width: 7rem;
-    color: black;
-    border: 0.3rem solid black;
-    margin: 0 auto;
-}
-
-.boton__comprar--primario:hover{
-    color: lightgreen;
-    border-color: lightgreen;
-    transition: all 0.3s ease;
-    cursor: pointer;
-}
-
-.boton__vertodo--resize{
+.productos-destacados__vertodo{
     width: 11rem;
     font-size: 1.2rem;
     font-weight: bold;
@@ -203,28 +209,27 @@ body {
 }
 
 .formulario{
-    display: block;
+    display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     padding: 2rem;
     border: 0.3rem solid black;
     text-align: center;
     box-shadow: 0 1px 5px blue;
+    align-items: center;
+    gap: 1rem;
 }
 
 .formulario__titulo{
     font-size: 1.5rem;
     font-weight: bold;
-    margin: 1.6rem 1.2rem;
-    margin-top: 3.8rem;
     color: black;
 }
 
 .formulario__etiqueta, .formulario__campo{
-    display: block;
     width: 50%;
     font-size: 1.2rem;
-    margin: 1rem auto;
     border: 2px;
     border-radius: 30px;
     color: black;
@@ -236,14 +241,11 @@ body {
     font-weight: bold;
     padding: 0.3rem;
     margin-top: 1.5rem;
-}
-
-.formulario__boton--estilos{
     color: black;
     border: 0.2rem solid black;
     cursor: pointer;
-    
 }
+
 
 .formulario__mensaje{
     font-size: 1.1rem;
@@ -265,11 +267,11 @@ body {
   max-width: 1200px;
   margin: 0 auto;
   text-align: left;
+  display: flex;
 }
 
-/* Cada sección como una columna con inline-block */
+
 .pie-pagina__seccion {
-  display: inline-block;
   vertical-align: top;
   width: 30%;
   min-width: 200px;
@@ -308,7 +310,7 @@ body {
   color: #fff;
 }
 
-/* Redes sociales con inline-block también */
+
 .pie-pagina__redes {
   margin-top: 0.5rem;
 }
